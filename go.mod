@@ -4,13 +4,13 @@ go 1.25
 
 require (
 	github.com/google/go-github/v75 v75.0.0
-	github.com/icinga/icinga-go-library v0.8.2
+	github.com/icinga/icinga-go-library v0.9.0
 	github.com/sethvargo/go-githubactions v1.3.2
 	github.com/stretchr/testify v1.11.1
 )
 
 require (
-	github.com/caarlos0/env/v11 v11.3.1 // indirect
+	github.com/caarlos0/env/v11 v11.4.0 // indirect
 	github.com/creasty/defaults v1.8.0 // indirect
 	github.com/davecgh/go-spew v1.1.1 // indirect
 	github.com/fatih/color v1.18.0 // indirect
